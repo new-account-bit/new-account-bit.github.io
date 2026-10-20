@@ -1,7 +1,7 @@
 Title: 심리 테스트 플랫폼: 심테창고
 Date: 2025-08-14 14:00
 Modified: 2025-08-14 14:00
-Category: 서비스
+Category: Service
 Tags: 심리 테스트, 최신 심리테스트, 인기 심리테스트, 심테창고
 Slug: 심리-테스트-플랫폼-심테창고
 Authors: mschoi
